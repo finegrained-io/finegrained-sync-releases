@@ -1,0 +1,17 @@
+{
+  "version": "0.5.0",
+  "tag": "v0.5.0",
+  "released_at": "2026-12-08T05:45:42Z",
+  "source": {
+    "repository": "finegrained-io/session-collector",
+    "commit": "6a07a0e4d03ad0a01ccc510941f4960acb3b90b5"
+  },
+  "assets": {
+    "finegrained-sync-macos.dmg": {
+      "sha256": "62062d3f0c0ff16f33b4558bbd4503281a25f75030f45a68aaa8e5c7bbce8108"
+    },
+    "finegrained-sync-windows.msi": {
+      "sha256": "b00f2a1c5a4a9479043e973150cc9a745df41ff143a814d1915ac697056ed545"
+    }
+  }
+}
